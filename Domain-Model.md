@@ -1,0 +1,1 @@
+Coming soon: An image of our domain model.
