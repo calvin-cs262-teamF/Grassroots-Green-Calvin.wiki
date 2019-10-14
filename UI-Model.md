@@ -1,1 +1,1 @@
-![](images/Elaboration1_PreliminaryDesign_UI_Model.png)
+[[images/Elaboration1_PreliminaryDesign_UI_Model.png|UI Model]]
