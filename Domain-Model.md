@@ -1,1 +1,1 @@
-Coming soon: An image of our domain model.
+![Domain Model](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/blob/master/images/DomainModel.jpg)
