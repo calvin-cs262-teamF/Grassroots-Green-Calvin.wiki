@@ -1,1 +1,1 @@
-Coming soon: An image of our user interface model.
+![](images/Elaboration1_PreliminaryDesign_UI_Model.png)
