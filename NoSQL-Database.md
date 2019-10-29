@@ -1,0 +1,1 @@
+![image](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/blob/master/images/database_structure.png)
