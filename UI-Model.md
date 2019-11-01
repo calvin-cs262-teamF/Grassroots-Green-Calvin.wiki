@@ -1,1 +1,1 @@
-![alt text](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/blob/master/images/Elaboration1_PreliminaryDesign_UI_Model.png)
+![alt text](https://https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/blob/master/images/Grassroots-Green-Calvin_UI_Model_Elaboration_2.png)
