@@ -1,1 +1,2 @@
+[Link to Database](https://console.firebase.google.com/u/0/project/grassroots-green-f30d4/database/firestore/data~2Fgroups~2FXoskSfG9vn55RhXDPY6p)
 ![image](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/blob/master/images/database_structure.png)
