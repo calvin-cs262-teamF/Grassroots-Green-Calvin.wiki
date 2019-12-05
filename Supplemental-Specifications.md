@@ -7,4 +7,4 @@
 - Technical Requirements
   - The app must be written using Flutter.
   - The app must use Firebase to store user data, such as preferences, meal history, and goal history.
-  - The app should respond in 2-3 seconds to user commands.
+  - The app should respond in less than 2 seconds to user commands.
