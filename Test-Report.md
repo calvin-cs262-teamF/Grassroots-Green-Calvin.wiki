@@ -18,7 +18,7 @@ While we would like to see this functionality in the future, time constraints me
 
 
 ### Learn Page
-A few testers ran into issues tapping on the text to get to the page. The issue was fixed by the last test we ran, as the page was updated during testing.
+A few testers ran into issues tapping on the text to get to the page. The issue was fixed by the time we ran the last test, as the page was updated during testing.
 
 ### Setting Defaults
 All but one of the testers were able to find the correct place to set user settings. That being said, we plan to change the word in the menu from “settings” to “preferences” to make it easier for users to understand what was on that page.
