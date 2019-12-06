@@ -8,4 +8,4 @@
 4. [UI Model](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/wiki/UI-Model)
 5. [Test Script](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/wiki/Test-Script)
 <br> - [Test Report](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/wiki/Test-Report)
-
+6. [End-User Documentation](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/wiki/End-User-Documentation)
