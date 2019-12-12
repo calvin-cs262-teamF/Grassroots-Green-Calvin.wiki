@@ -1,4 +1,4 @@
-# Welcome to the Grassroots-Green-Calvin wiki!
+# Welcome to the Grassroots-Green-Calvin Wiki!
 
 1. [Domain Model](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/wiki/Domain-Model)
 2. [NoSQL Database](https://github.com/calvin-cs262-teamF/Grassroots-Green-Calvin/wiki/NoSQL-Database)
